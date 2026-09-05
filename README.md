@@ -102,16 +102,14 @@
   </p>
 </div>
 
- [![danro-dev github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=danro-dev&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
 
 <div align="center">
   <h3>🔗 Connect with me:</h3>
   <p>
-    <a href="https://www.linkedin.com/in/daniel-rojas-grass-5a7b67257" target="_blank" rel="noreferrer">
+    <a href="https://www.linkedin.com/in/danrodev" target="_blank" rel="noreferrer">
       <img src="/Images/icons8-linkedin-100.png" alt="LinkedIn" height="40" width="40" />
     </a>
-    <a href="https://github.com/DanRo3" target="_blank" rel="noreferrer"> <!-- Reemplaza DanRo3 con tu usuario si es diferente -->
+    <a href="https://github.com/danro-dev" target="_blank" rel="noreferrer"> <!-- Reemplaza DanRo3 con tu usuario si es diferente -->
       <img src="/Images/github.png" alt="GitHub" height="40" width="40" />
     </a>
     <a href="https://x.com/grass_rojas" target="_blank" rel="noreferrer"> <!-- Reemplaza TU_USUARIO_X con tu usuario de X/Twitter -->

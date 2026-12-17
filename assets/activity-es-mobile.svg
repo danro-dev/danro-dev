@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="448" height="1000" viewBox="0 0 448 1000" font-family="Arial, Helvetica, sans-serif">
-<title>5929 contribuciones desde 2022 · 163 repositorios · 5 organizaciones · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51), Shell (35), Makefile (19), PowerShell (9), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), Go (2), HCL (2), MDX (2), SCSS (2), Astro (1), BibTeX Style (1), C (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), Procfile (1), Ren'Py (1), Rust (1)</title>
+<title>5929 contribuciones desde 2022 · 164 repositorios · 5 organizaciones · HTML (111), JavaScript (110), CSS (102), TypeScript (98), Python (59), Dockerfile (51), Shell (35), Makefile (19), PowerShell (9), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), Go (2), HCL (2), MDX (2), SCSS (2), Astro (1), BibTeX Style (1), C (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), Procfile (1), Ren'Py (1), Rust (1)</title>
 <style>
 @media (prefers-reduced-motion:no-preference){
  .star{animation:light 3.7s ease-in-out infinite}
@@ -87,7 +87,7 @@
 <rect x="314" y="249" width="6" height="6" rx="0" fill="#ffc266"/>
 <text x="326" y="258" font-size="14" font-weight="400" text-anchor="start" fill="#c3b9bc">Más</text>
 <rect x="18" y="276" width="412" height="1" rx="0" fill="#36323c"/>
-<g transform="translate(74.66666666666667 0)"><text x="0" y="312" font-size="27" font-weight="700" text-anchor="middle" fill="#ff803c">163</text><text x="0" y="335" font-size="15" font-weight="500" text-anchor="middle" fill="#f9f4ed">Repositorios</text></g>
+<g transform="translate(74.66666666666667 0)"><text x="0" y="312" font-size="27" font-weight="700" text-anchor="middle" fill="#ff803c">164</text><text x="0" y="335" font-size="15" font-weight="500" text-anchor="middle" fill="#f9f4ed">Repositorios</text></g>
 <g transform="translate(224 0)"><text x="0" y="312" font-size="27" font-weight="700" text-anchor="middle" fill="#ff803c">84</text><text x="0" y="335" font-size="15" font-weight="500" text-anchor="middle" fill="#f9f4ed">Repos externos</text></g>
 <g transform="translate(373.33333333333337 0)"><text x="0" y="312" font-size="27" font-weight="700" text-anchor="middle" fill="#ff803c">5</text><text x="0" y="335" font-size="15" font-weight="500" text-anchor="middle" fill="#f9f4ed">Organizaciones</text></g>
 <rect x="18" y="355" width="412" height="1" rx="0" fill="#36323c"/>
@@ -97,13 +97,13 @@
 <rect x="18" y="428" width="190" height="6" rx="2" fill="#332a30"/>
 <rect x="18" y="428" width="129" height="6" rx="2" fill="#ff803c"/>
 <text x="240" y="418" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">JavaScript</text>
-<text x="430" y="418" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">109</text>
+<text x="430" y="418" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">110</text>
 <rect x="240" y="428" width="190" height="6" rx="2" fill="#332a30"/>
 <rect x="240" y="428" width="127" height="6" rx="2" fill="#ff803c"/>
 <text x="18" y="472" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">CSS</text>
 <text x="208" y="472" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">102</text>
 <rect x="18" y="482" width="190" height="6" rx="2" fill="#332a30"/>
-<rect x="18" y="482" width="119" height="6" rx="2" fill="#ff803c"/>
+<rect x="18" y="482" width="118" height="6" rx="2" fill="#ff803c"/>
 <text x="240" y="472" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">TypeScript</text>
 <text x="430" y="472" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">98</text>
 <rect x="240" y="482" width="190" height="6" rx="2" fill="#332a30"/>
@@ -111,7 +111,7 @@
 <text x="18" y="526" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">Python</text>
 <text x="208" y="526" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">59</text>
 <rect x="18" y="536" width="190" height="6" rx="2" fill="#332a30"/>
-<rect x="18" y="536" width="69" height="6" rx="2" fill="#ff803c"/>
+<rect x="18" y="536" width="68" height="6" rx="2" fill="#ff803c"/>
 <text x="240" y="526" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">Dockerfile</text>
 <text x="430" y="526" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">51</text>
 <rect x="240" y="536" width="190" height="6" rx="2" fill="#332a30"/>

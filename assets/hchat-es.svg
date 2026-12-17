@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-label="HChat · LangGraph">
+<defs>
+<pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#ffffff" opacity=".16"/></pattern>
+<radialGradient id="orb" cx=".35" cy=".2" r=".8"><stop stop-color="#4b2618"/><stop offset="1" stop-color="#141216"/></radialGradient>
+<linearGradient id="trail"><stop stop-color="#ff5c0a" stop-opacity="0"/><stop offset="1" stop-color="#ff9f4b"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#ffedd0"/><stop offset=".25" stop-color="#ffa348"/><stop offset="1" stop-color="#ff4d00" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){.signal{animation:move 6s ease-in-out infinite;visibility:visible}.active{animation:pulse 6s ease infinite}.a1{animation-delay:1.55s}.a2{animation-delay:3.1s}.a3{animation-delay:4.65s}}
+@keyframes move{0%,8%{transform:translateX(111px)}26%,34%{transform:translateX(317px)}52%,60%{transform:translateX(523px)}78%,100%{transform:translateX(729px)}}
+@keyframes pulse{0%,9%{opacity:1}19%,92%{opacity:.08}100%{opacity:1}}
+</style>
+<rect width="840" height="270" rx="12" fill="#0b0d11"/><rect width="840" height="270" rx="12" fill="url(#grid)"/>
+<g transform="translate(30 28) scale(.8)"><path fill="#ff671c" d="M0 16 9 0h5L5 16zm9 0L18 0h5l-9 16zm9 0 9-16h5l-9 16z"/></g><text x="70" y="42" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="19" text-anchor="start" font-weight="600">¿Qué barcos llegaron a La Habana?</text><text x="808" y="41" font-family="Consolas,monospace" font-size="15" letter-spacing="2" text-anchor="end" fill="#ff8947">HCHAT / LANGGRAPH</text>
+<path d="M30 66H810" stroke="#34363a"/><path stroke="#8c4a26" stroke-width="2" d="M111 130H729"/>
+<g visibility="hidden" class="signal" style="transform-origin:0 0"><path d="M-55 130H0" stroke="url(#trail)" stroke-width="3"/><circle cy="130" r="13" fill="url(#light)"/><circle cy="130" r="3" fill="white"/></g>
+<path stroke="#ff7a33" stroke-width="2.5" d="M209 124l7 6-7 6m206-12 7 6-7 6m206-12 7 6-7 6" fill="none"/>
+<g transform="translate(111 130)">
+<circle r="49" fill="#0e1014" stroke="#44454b" stroke-dasharray="2 5"/><circle r="41" fill="url(#orb)" stroke="#ad522a"/><circle class="active a0" r="41" fill="none" stroke="#ff8f49" stroke-width="2.5"/><path d="M-16-13h32v21h-16l-9 7v-7h-7z M-8-5h16M-8 1h10" fill="none" stroke="#ff843e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="85" fill="#f7f8fa" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle" font-weight="600">Interpretar</text><text x="0" y="110" fill="#bdc1ca" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="400">Intención</text></g>
+<g transform="translate(317 130)">
+<circle r="49" fill="#0e1014" stroke="#44454b" stroke-dasharray="2 5"/><circle r="41" fill="url(#orb)" stroke="#ad522a"/><circle class="active a1" r="41" fill="none" stroke="#ff8f49" stroke-width="2.5"/><path d="M-15-9a15 6 0 1 0 30 0a15 6 0 1 0-30 0v18a15 6 0 0 0 30 0V-9M-15 0a15 6 0 0 0 30 0" fill="none" stroke="#ff843e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="85" fill="#f7f8fa" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle" font-weight="600">Analizar</text><text x="0" y="110" fill="#bdc1ca" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="400">PandasAI</text></g>
+<g transform="translate(523 130)">
+<circle r="49" fill="#0e1014" stroke="#44454b" stroke-dasharray="2 5"/><circle r="41" fill="url(#orb)" stroke="#ad522a"/><circle class="active a2" r="41" fill="none" stroke="#ff8f49" stroke-width="2.5"/><path d="M-15-13h12M-15-4h30M-15 5h30M-15 14h18M9-13h6" fill="none" stroke="#ff843e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="85" fill="#f7f8fa" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle" font-weight="600">Dar formato</text><text x="0" y="110" fill="#bdc1ca" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="400">Texto o gráfico</text></g>
+<g transform="translate(729 130)">
+<circle r="49" fill="#0e1014" stroke="#44454b" stroke-dasharray="2 5"/><circle r="41" fill="url(#orb)" stroke="#ad522a"/><circle class="active a3" r="41" fill="none" stroke="#ff8f49" stroke-width="2.5"/><path d="M0-17 15-11v10Q14 11 0 18Q-14 11-15-1v-10Z M-7 0l5 5 10-11" fill="none" stroke="#ff843e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="85" fill="#f7f8fa" font-family="Arial, Helvetica, sans-serif" font-size="23" text-anchor="middle" font-weight="600">Validar</text><text x="0" y="110" fill="#bdc1ca" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" font-weight="400">Respuesta</text></g>
+</svg>

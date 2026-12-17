@@ -1,120 +1,59 @@
-<div align="center">
-  <a href="#"><img src="./Images/fondo.png" alt="Banner Profile" width="100%"></a>
-</div>
+<p align="center">
+  <img src="./assets/danro.webp" width="100%" alt="Daniel Rojas Grass · DanRo · AI &amp; Full-Stack Engineer">
+</p>
 
-<img src="/Images/line-neon.gif" width="100%">
+<p align="center">
+  <a href="https://danro-dev.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/danrodev/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:danrodeveloper@outlook.com"><strong>Email</strong></a> &nbsp; · &nbsp;
+  <a href="./README.es.md">Español</a>
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Lora&pause=1000&color=%236FDA44&size=32¢er=true&vCenter=true&width=600&lines=Hello+World!+I'm+DanRo+%F0%9F%91%8B;Informatic+Science+Engineer;" alt="Typing SVG" />
-</div>
+I’m **Daniel Rojas Grass**. I build **multi-agent systems**, from the Python services that retrieve context and call tools to the React interfaces where people check the results.
 
-<img src="/Images/line-neon.gif" width="100%">
+I’ve led frontend development and designed software for retrieval-augmented generation (RAG) and local voice assistants. I use **Claude Code**, **Codex** and **Google Antigravity** to split work across agents, test changes and review the code before it ships.
 
-<div>
-  <p>
-    Hi there! I'm <strong>DanRo</strong>, an Informatics Science Engineer with a strong foundation in <strong>Frontend Development</strong> and a growing expertise in intelligent systems. I specialize in designing and implementing <strong>Multi-Agent Systems (MAS)</strong>, where autonomous agents collaborate to solve complex problems. I also build <strong>RAG (Retrieval-Augmented Generation)</strong> systems powered by Large Language Models (LLMs), combining structured and unstructured data to deliver smart, contextual responses. Currently, I'm expanding my skills in <strong>Data Science</strong> to further enhance the analytical power of the systems I develop.
-  </p>
-  <p>
-    📫 Reach me at: <strong>danrodeveloper@outlook.com</strong>
-  </p>
-</div>
+<p align="center">
+  <a href="https://claude.com/product/claude-code"><img src="./assets/claude.svg" alt="Claude Code" height="44"></a>
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" alt="Codex" height="44"></a>
+  <a href="https://antigravity.google/"><img src="./assets/antigravity.svg" alt="Google Antigravity" height="44"></a>
+</p>
 
----
+## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Selected work
 
-## 🚀 Expertise: Multi-Agent Systems (MAS)
+<img src="./assets/hchat-icon.svg" width="18" alt=""> &nbsp;**[HChat](https://github.com/danro-dev/Sistema-Multiagente-HChat)** &nbsp; For my thesis, I built a way to ask questions in Spanish about shipping records from *Diario de la Marina*. Four agents turn a question into a query, run it against the archive with PandasAI, format the result and check it before FastAPI returns the answer.
 
-- Architecting collaborative and autonomous agent behaviors.
-- Implementing communication and coordination protocols between agents.
-- Leveraging Large Language Models (LLMs) and their APIs to enhance agent intelligence and interaction.
-- Developing and simulating complex scenarios for agent-based modeling.
+<p align="center"><a href="https://github.com/danro-dev/Sistema-Multiagente-HChat">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hchat-en-mobile.svg">
+    <img src="./assets/hchat-en.svg" width="100%" alt="HChat · Which ships arrived in Havana? LangGraph routes the question through interpretation, analysis, formatting and validation.">
+  </picture>
+</a></p>
 
-**Key Tools & Frameworks I work with:**
+<img src="./assets/qry-icon.svg" width="18" alt=""> &nbsp;**[qry-doc](https://github.com/danro-dev/qry-doc)** &nbsp; Ask a question about a CSV file or SQL database and get a chart, a filtered dataset or a PDF report. Built with Python and PandasAI.
 
-- **Langchain** & **LangGraph** for building contextual AI applications and agentic workflows.
-- **OpenAI API** (GPT models) for advanced natural language understanding and generation.
-- **Gemini API** (Google AI) for multimodal and cutting-edge generative AI capabilities.
-- **Google's Agents Development Kit (ADK)** for creating robust and scalable agent solutions.
-- Python (with core AI/ML libraries) for agent logic and intelligence.
+<img src="./assets/jarv1s-icon.svg" width="18" alt=""> &nbsp;**[Jarv1s](https://github.com/danro-dev/Jarv1s)** &nbsp; A local voice assistant prototype. Whisper transcribes speech, a model in LM Studio answers and Piper reads the reply aloud.
 
----
+<img src="./assets/audire-icon.svg" width="18" alt=""> &nbsp;**[Audire](https://github.com/danro-dev/Audire)** &nbsp; An offline Android reader and audiobook player built with Kotlin and Jetpack Compose. Reading progress and notes travel with your files.
 
-<h3 align="left">🛠️ Skills & Technologies:</h3>
+## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Technology stack
 
-<div align="center">
+<img src="./assets/stack.svg" width="100%" alt="Python, TypeScript, React, Next.js, FastAPI, LangGraph, OpenAI, Gemini, MCP, n8n, PostgreSQL, Docker, AWS, Git">
 
-**Programming languages:**
+| Area | Languages, frameworks & tools |
+| :--- | :--- |
+| **Agents & retrieval** | LangGraph · LangChain · LangSmith · Google ADK · MCP · A2A · RAG · n8n |
+| **Models & voice** | OpenAI API · Gemini API · Hugging Face · LM Studio · Whisper · Piper · Vapi |
+| **Languages** | Python · TypeScript · JavaScript · Kotlin · Java · C++ · SQL |
+| **Interfaces** | React · Next.js · Redux · Astro · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Ant Design · Gradio · Jetpack Compose |
+| **Backend** | FastAPI · Django · Django REST Framework · Node.js · Express · Spring Boot · WebSockets |
+| **Data & analysis** | PostgreSQL · MongoDB · ChromaDB · Pinecone · pandas · PandasAI · Jupyter · Google Colab |
+| **Cloud & tools** | AWS Lambda · API Gateway · Docker · Git · GitHub · VS Code · Cursor · GitHub Copilot · NetBeans |
 
-  <p>
-      <img src="/Images/pyhton.png" alt="Python" width="50" height="50"/>
-      <img src="/Images/typescript.png" alt="TypeScript" width="50" height="50"/>
-      <img src="/Images/javascript.jpeg" alt="JavaScript" width="50" height="50"/>
-      <img src="/Images/java.png" alt="Java" width="50" height="50"/>
-      <img src="/Images/cplusplus.png" alt="C++" width="50" height="50"/>
-  </p>
+<img src="./assets/orbit.svg" width="100%" alt="">
 
-**Frontend Development:**
-
-  <p>
-      <img src="/Images/html.png" alt="HTML5" width="50" height="50"/>
-      <img src="/Images/css.png" alt="CSS3" width="50" height="50"/>
-      <img src="/Images/react.png" alt="React" width="50" height="50"/>
-      <img src="/Images/Next.js-900x0.png" alt="Next.js" width="50" height="50""/>
-      <img src="/Images/tailwind.png" alt="TailwindCSS" width="50" height="50"/>
-      <img src="/Images/bootstrap.png" alt="Bootstrap" width="50" height="50"/>
-      <img src="/Images/andt.png" alt="Ant Design" width="50" height="50"/>
-      <img src="/Images/gradio-color.png" alt="Gradio" width="50" height="50"/>
-  </p>
-
-**🤖 Multi-Agent Systems & AI:**
-
-  <p>
-      <img src="/Images/langchain.svg" alt="Langchain" width="50" height="50"/>
-      <img src="/Images/langgraph-color.png" alt="Langgraph" width="50" height="50"/>
-      <img src="/Images/langsmith-color.png" alt="Langsmith" width="50" height="50"/>
-      <img src="/Images/ADK.png" alt="ADK" width="50" height="50"/>
-      <img src="/Images/mcp.png" alt="MCP" width="50" height="50"/>
-      <img src="/Images/a2a-logo-white.svg" alt="A2A" width="50" height="50"/>
-      <img src="/Images/n8n-color.png" alt="N8N" width="50" height="50"/>
-      <img src="/Images/gemini-color.png" alt="Gemini API" width="50" height="50"/>
-      <img src="/Images/openai.png" alt="OpenAi Platform" width="50" height="50"/>
-      <img src="/Images/huggingface-color.png" alt="Huggingface" width="50" height="50"/>
-  </p>
-
-**Backend & Databases:**
-
-  <p>
-      <img src="/Images/icons8-django-a-high-level-python-web-framework-that-encourages-rapid-development-100.png" alt="Django" width="50" height="50"/>
-      <img src="/Images/spring-boot.png" alt="Spring" width="50" height="50"/>
-      <img src="/Images/postgre.png" alt="PostgreSQL" width="50" height="50"/>
-      <img src="/Images/chroma.png" alt="ChromaDB" width="50" height="50"/>
-  </p>
-
-**Tools & Platforms:**
-
-  <p>
-      <img src="/Images/icons8-git-96.png" alt="Git" width="50" height="50"/>
-      <img src="/Images/github.png" alt="GitHub" width="50" height="50"/>
-      <img src="/Images/visual-studio-code.png" alt="VS Code" width="50" height="50"/>
-      <img src="/Images/docker-mark-blue.svg" alt="Docker" width="50" height="50"/>
-      <img src="/Images/lmstudio.png" alt="LMStudio" width="50" height="50"/>
-      <img src="/Images/colab.png" alt="Colab" width="50" height="50"/>
-      <img src="/Images/NetBeans.png" alt="NetBeans" width="50" height="50"/>
-  </p>
-</div>
-
-
-<div align="center">
-  <h3>🔗 Connect with me:</h3>
-  <p>
-    <a href="https://www.linkedin.com/in/danrodev" target="_blank" rel="noreferrer">
-      <img src="/Images/icons8-linkedin-100.png" alt="LinkedIn" height="40" width="40" />
-    </a>
-    <a href="https://github.com/danro-dev" target="_blank" rel="noreferrer"> <!-- Reemplaza DanRo3 con tu usuario si es diferente -->
-      <img src="/Images/github.png" alt="GitHub" height="40" width="40" />
-    </a>
-    <a href="https://x.com/grass_rojas" target="_blank" rel="noreferrer"> <!-- Reemplaza TU_USUARIO_X con tu usuario de X/Twitter -->
-      <img src="/Images/x.png" alt="X" height="40" width="40" />
-    </a>
-  </p>
-  <p>Daniel Rojas Grass © 2026</p>
-</div>
+<p align="center">
+  <strong>Have a project in mind?</strong> &nbsp; <a href="mailto:danrodeveloper@outlook.com">danrodeveloper@outlook.com</a>
+  <br>
+  <a href="https://github.com/danro-dev">GitHub</a> &nbsp; · &nbsp; <a href="https://x.com/danrodev">X / @danrodev</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/danrodev/">LinkedIn</a>
+</p>

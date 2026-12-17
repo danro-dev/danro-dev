@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="448" height="580" viewBox="0 0 448 580" font-family="Arial, Helvetica, sans-serif">
-<title>5927 contribuciones desde 2022 · 163 repositorios · 5 organizaciones · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51)</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="1000" viewBox="0 0 448 1000" font-family="Arial, Helvetica, sans-serif">
+<title>5927 contribuciones desde 2022 · 163 repositorios · 5 organizaciones · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51), Shell (35), Makefile (19), PowerShell (9), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), Go (2), HCL (2), MDX (2), SCSS (2), Astro (1), BibTeX Style (1), C (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), Procfile (1), Ren'Py (1), Rust (1)</title>
 <style>
 @media (prefers-reduced-motion:no-preference){
  .star{animation:light 3.7s ease-in-out infinite}
@@ -13,9 +13,9 @@
 @keyframes wave{0%,100%{transform:translateX(-1px);opacity:.2}50%{transform:translateX(3px);opacity:1}}
 @keyframes shoot{0%,55%{opacity:0;transform:translate(199px,1px)}58%{opacity:.9}68%,100%{opacity:0;transform:translate(145px,19px)}}
 </style>
-<clipPath id="frame"><rect width="448" height="580" rx="14"/></clipPath>
+<clipPath id="frame"><rect width="448" height="1000" rx="14"/></clipPath>
 <g clip-path="url(#frame)">
-<path fill="#0b0c14" d="M0 0H448V580H0Z"/>
+<path fill="#0b0c14" d="M0 0H448V1000H0Z"/>
 <g transform="scale(2)"><defs>
     <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b0c16"/><stop offset=".26" stop-color="#392033"/><stop offset=".53" stop-color="#c34629"/><stop offset=".74" stop-color="#ff982f"/></linearGradient>
     <radialGradient id="sun"><stop stop-color="#ffcf4c"/><stop offset="0.5" stop-color="#ff7a0a" stop-opacity=".85"/><stop offset="1" stop-color="#ff6000" stop-opacity="0"/></radialGradient>
@@ -91,7 +91,7 @@
 <g transform="translate(224 0)"><text x="0" y="312" font-size="27" font-weight="700" text-anchor="middle" fill="#ff803c">84</text><text x="0" y="335" font-size="15" font-weight="500" text-anchor="middle" fill="#f9f4ed">Repos externos</text></g>
 <g transform="translate(373.33333333333337 0)"><text x="0" y="312" font-size="27" font-weight="700" text-anchor="middle" fill="#ff803c">5</text><text x="0" y="335" font-size="15" font-weight="500" text-anchor="middle" fill="#f9f4ed">Organizaciones</text></g>
 <rect x="18" y="355" width="412" height="1" rx="0" fill="#36323c"/>
-<text x="18" y="382" font-size="17" font-weight="700" text-anchor="start" fill="#f9f4ed">Lenguajes por número de repositorios</text>
+<text x="18" y="382" font-size="17" font-weight="700" text-anchor="start" fill="#f9f4ed">29 lenguajes por número de repositorios</text>
 <text x="18" y="418" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">HTML</text>
 <text x="208" y="418" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">111</text>
 <rect x="18" y="428" width="190" height="6" rx="2" fill="#332a30"/>
@@ -100,20 +100,88 @@
 <text x="430" y="418" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">109</text>
 <rect x="240" y="428" width="190" height="6" rx="2" fill="#332a30"/>
 <rect x="240" y="428" width="127" height="6" rx="2" fill="#ff803c"/>
-<text x="18" y="476" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">CSS</text>
-<text x="208" y="476" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">102</text>
-<rect x="18" y="486" width="190" height="6" rx="2" fill="#332a30"/>
-<rect x="18" y="486" width="119" height="6" rx="2" fill="#ff803c"/>
-<text x="240" y="476" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">TypeScript</text>
-<text x="430" y="476" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">98</text>
-<rect x="240" y="486" width="190" height="6" rx="2" fill="#332a30"/>
-<rect x="240" y="486" width="114" height="6" rx="2" fill="#ff803c"/>
-<text x="18" y="534" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">Python</text>
-<text x="208" y="534" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">59</text>
-<rect x="18" y="544" width="190" height="6" rx="2" fill="#332a30"/>
-<rect x="18" y="544" width="69" height="6" rx="2" fill="#ff803c"/>
-<text x="240" y="534" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">Dockerfile</text>
-<text x="430" y="534" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">51</text>
-<rect x="240" y="544" width="190" height="6" rx="2" fill="#332a30"/>
-<rect x="240" y="544" width="59" height="6" rx="2" fill="#ff803c"/>
+<text x="18" y="472" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">CSS</text>
+<text x="208" y="472" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">102</text>
+<rect x="18" y="482" width="190" height="6" rx="2" fill="#332a30"/>
+<rect x="18" y="482" width="119" height="6" rx="2" fill="#ff803c"/>
+<text x="240" y="472" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">TypeScript</text>
+<text x="430" y="472" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">98</text>
+<rect x="240" y="482" width="190" height="6" rx="2" fill="#332a30"/>
+<rect x="240" y="482" width="114" height="6" rx="2" fill="#ff803c"/>
+<text x="18" y="526" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">Python</text>
+<text x="208" y="526" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">59</text>
+<rect x="18" y="536" width="190" height="6" rx="2" fill="#332a30"/>
+<rect x="18" y="536" width="69" height="6" rx="2" fill="#ff803c"/>
+<text x="240" y="526" font-size="16" font-weight="500" text-anchor="start" fill="#f9f4ed">Dockerfile</text>
+<text x="430" y="526" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">51</text>
+<rect x="240" y="536" width="190" height="6" rx="2" fill="#332a30"/>
+<rect x="240" y="536" width="59" height="6" rx="2" fill="#ff803c"/>
+<text x="18" y="580" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Shell</text>
+<text x="208" y="580" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">35</text>
+<rect x="18" y="589" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="580" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Makefile</text>
+<text x="430" y="580" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">19</text>
+<rect x="240" y="589" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="613" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">PowerShell</text>
+<text x="208" y="613" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">9</text>
+<rect x="18" y="622" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="613" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">PLpgSQL</text>
+<text x="430" y="613" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">8</text>
+<rect x="240" y="622" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="646" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Mako</text>
+<text x="208" y="646" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">7</text>
+<rect x="18" y="655" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="646" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">TeX</text>
+<text x="430" y="646" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">5</text>
+<rect x="240" y="655" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="679" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Batchfile</text>
+<text x="208" y="679" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">3</text>
+<rect x="18" y="688" width="190" height="1" rx="0" fill="#2c2831"/>
+<text textLength="145" lengthAdjust="spacingAndGlyphs" x="240" y="679" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Jupyter Notebook</text>
+<text x="430" y="679" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">3</text>
+<rect x="240" y="688" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="712" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Go</text>
+<text x="208" y="712" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">2</text>
+<rect x="18" y="721" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="712" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">HCL</text>
+<text x="430" y="712" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">2</text>
+<rect x="240" y="721" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="745" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">MDX</text>
+<text x="208" y="745" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">2</text>
+<rect x="18" y="754" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="745" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">SCSS</text>
+<text x="430" y="745" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">2</text>
+<rect x="240" y="754" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="778" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Astro</text>
+<text x="208" y="778" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="18" y="787" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="778" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">BibTeX Style</text>
+<text x="430" y="778" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="240" y="787" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="811" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">C</text>
+<text x="208" y="811" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="18" y="820" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="811" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">C#</text>
+<text x="430" y="811" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="240" y="820" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="844" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">C++</text>
+<text x="208" y="844" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="18" y="853" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="844" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Go Template</text>
+<text x="430" y="844" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="240" y="853" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="877" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Java</text>
+<text x="208" y="877" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="18" y="886" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="877" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Kotlin</text>
+<text x="430" y="877" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="240" y="886" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="18" y="910" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Procfile</text>
+<text x="208" y="910" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<rect x="18" y="919" width="190" height="1" rx="0" fill="#2c2831"/>
+<text x="240" y="910" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Ren'Py</text>
+<text x="430" y="910" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<text x="18" y="943" font-size="16" font-weight="500" text-anchor="start" fill="#e2dde2">Rust</text>
+<text x="208" y="943" font-size="16" font-weight="700" text-anchor="end" fill="#ffb380">1</text>
+<text x="18" y="981" font-size="14" font-weight="500" text-anchor="start" fill="#c3b9bc">Datos de repositorios · 17 Dic 2026</text>
 </g></svg>

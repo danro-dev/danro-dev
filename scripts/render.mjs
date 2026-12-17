@@ -12,18 +12,19 @@ function pixelNumber(n){
   return '<path transform="translate(9 12) scale(3)" fill="#fff3d8" d="'+parts.join('')+'"/>'
 }
 const months=['Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec','Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic']
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const orange='#ff803c', white='#f9f4ed',muted='#c3b9bc'
 const rect=(x,y,w,h,fill,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"/>`
 const text=(x,y,size,s,c=white,weight=500,end=false)=>`<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" text-anchor="${end?'end':'start'}" fill="${c}">${esc(s)}</text>`
 const sum=a=>a.reduce((x,y)=>x+y,0)
 const period=364
-export function render({history,today,repos,external,orgs,languages}){
+export function render({history,today,repos,external,orgs,languages,repositoryDate=today}){
   const dates=Object.keys(history).sort(),values=dates.map(k=>history[k])
   const total=sum(values), last=values.slice(-period)
   assert.equal(dates.at(-1),today)
   assert.equal(Date.parse(today)-Date.parse(dates.at(-period)),(period-1)*86400000)
-  assert.equal(languages.length,6)
+  assert(languages.length>0 && languages.every(([key,count])=>typeof key==='string' && key.length>0 && Number.isInteger(count) && count>0 && count<=repos))
+  assert.equal(new Set(languages.map(([name])=>name)).size,languages.length)
   assert(external<=repos && orgs<=external && repos>0)
   const scene=skyline()
   for(const es of [false,true]){
@@ -32,7 +33,12 @@ export function render({history,today,repos,external,orgs,languages}){
     const title=t(total+' contributions since 2022',total+' contribuciones desde 2022')
     const alt=title+' · '+repos+t(' repositories',' repositorios')+' · '+orgs+t(' organizations',' organizaciones')+' · '+languages.map(([k,n])=>k+' ('+n+')').join(', ')
     for(const mobile of [false,true]){
-      const w=mobile?448:896, h=mobile?580:744
+      const w=mobile?448:896
+      const cols=mobile?2:3
+      const featured=Math.min(6,languages.length)
+      const rowHeight=mobile?54:51, extraHeight=mobile?33:34
+      const extraRows=Math.ceil((languages.length-featured)/cols)
+      const h=(mobile?382:609)+rowHeight*Math.ceil(featured/cols)+extraHeight*extraRows+(extraRows?28:20)+32
       const x=mobile?18:33, pitch=mobile?8:16, color=['#25232e','#6b3428','#b4491c','#ff7321','#ffc266']
       const body=[`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Arial, Helvetica, sans-serif">
 <title>${esc(alt)}</title>
@@ -83,19 +89,27 @@ ${text(9,35,6.1,t('Contributions','Contribuciones'),white,700)}
       })
       const ly=sy+(mobile?70:79)
       body.push(rect(x,sy+43,w-2*x,1,'#36323c'))
-      body.push(text(x,ly,mobile?17:21,t('Languages by repository count','Lenguajes por número de repositorios'),white,700))
-      const cols=mobile?2:3,colW=(w-x*2+32)/cols
+      body.push(text(x,ly,mobile?17:21,languages.length+t(' languages by repository count',' lenguajes por número de repositorios'),white,700))
+      const colW=(w-x*2+32)/cols
       languages.forEach(([name,n],i)=>{
-        const left=x+i%cols*colW,top=ly+36+Math.floor(i/cols)*(mobile?58:54),width=colW-32
-        body.push(text(left,top,mobile?16:18,name),text(left+width,top,mobile?16:18,n,'#ffb380',700,true))
-        const size=Math.round(width*n/repos)
-        body.push(rect(left,top+10,width,6,'#332a30',2),rect(left,top+10,size,6,orange,2))
+        const left=x+i%cols*colW,width=colW-32
+        const top=ly+36+Math.floor(Math.min(i,featured)/cols)*rowHeight+Math.floor(Math.max(0,i-featured)/cols)*extraHeight
+        const size=mobile?16:18, labelWidth=width-45
+        const label=text(left,top,size,name,i<featured?white:'#e2dde2')
+        const estimated=[...name].reduce((w,c)=>w+(/[MW@]/.test(c)?.93:/[il. ]/.test(c)?.3:/[A-Z]/.test(c)?.73:.59),0)*size
+        body.push(estimated>labelWidth?label.replace('<text ','<text textLength="'+labelWidth+'" lengthAdjust="spacingAndGlyphs" '):label)
+        body.push(text(left+width,top,size,n,'#ffb380',700,true))
+        if(i<featured){
+          const length=Math.max(2,Math.round(width*n/repos))
+          body.push(rect(left,top+10,width,6,'#332a30',2),rect(left,top+10,length,6,orange,2))
+        }else if(i+cols<languages.length)body.push(rect(left,top+9,width,1,'#2c2831'))
       })
+      body.push(text(x,h-19,mobile?14:16,t('Repository data','Datos de repositorios')+' · '+df(repositoryDate),muted))
       body.push('</g></svg>')
       writeFileSync('assets/activity-'+lang+(mobile?'-mobile':'')+'.svg',body.join('\n')+'\n')
     }
     const filename=es?'README.es.md':'README.md'
-    const md=readFileSync(filename,'utf8').replace(/alt="GitHub · [^"]*"/,'alt="GitHub · '+esc(alt)+'"')
+    const md=readFileSync(filename,'utf8').replace(/alt="GitHub · [^"]*"/,()=>'alt="GitHub · '+esc(alt)+'"')
     writeFileSync(filename,md)
   }
 }

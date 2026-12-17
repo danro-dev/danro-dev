@@ -24,11 +24,11 @@ I design **multi-agent systems** that retrieve context with RAG and use tools th
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/activity-en-mobile.svg">
-    <img src="./assets/activity-en.svg" width="100%" alt="GitHub · 5927 contributions since 2022 · 163 repositories · 5 organizations · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51)">
+    <img src="./assets/activity-en.svg" width="100%" alt="GitHub · 5927 contributions since 2022 · 163 repositories · 5 organizations · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51), Shell (35), Makefile (19), PowerShell (9), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), Go (2), HCL (2), MDX (2), SCSS (2), Astro (1), BibTeX Style (1), C (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), Procfile (1), Ren'Py (1), Rust (1)">
   </picture>
 </p>
 
-The calendar includes public and private contributions. Each language is counted once per repository where I’ve contributed commits or pull requests. Forks are excluded.
+The calendar includes public and private contributions. Each language counts once per repository where I’ve contributed commits or pull requests, including team projects. The counts reflect the languages in those codebases.
 
 ## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Technology stack
 

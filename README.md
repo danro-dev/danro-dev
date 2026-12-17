@@ -9,9 +9,9 @@
   <a href="./README.es.md">Español</a>
 </p>
 
-I’m **Daniel Rojas Grass**. I build **multi-agent systems**, from the Python services that retrieve context and call tools to the React interfaces where people check the results.
+I’m **Daniel Rojas Grass**, an AI researcher and full-stack engineer. I build **voice agents for CRM platforms** that take part in phone calls. I work on both sides of the conversation, from processing speech in real time to designing what the team sees when the call ends.
 
-I’ve led frontend development and designed software for retrieval-augmented generation (RAG) and local voice assistants. I use **Claude Code**, **Codex** and **Google Antigravity** to split work across agents, test changes and review the code before it ships.
+I design **multi-agent systems** that retrieve context with RAG and use tools through MCP. I’ve led frontend development and use **Claude Code**, **Codex** and **Google Antigravity** to divide work among agents, test changes and review their code.
 
 <p align="center">
   <a href="https://claude.com/product/claude-code"><img src="./assets/claude.svg" alt="Claude Code" height="44"></a>
@@ -19,22 +19,16 @@ I’ve led frontend development and designed software for retrieval-augmented ge
   <a href="https://antigravity.google/"><img src="./assets/antigravity.svg" alt="Google Antigravity" height="44"></a>
 </p>
 
-## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Selected work
+## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;GitHub activity
 
-<img src="./assets/hchat-icon.svg" width="18" alt=""> &nbsp;**[HChat](https://github.com/danro-dev/Sistema-Multiagente-HChat)** &nbsp; For my thesis, I built a way to ask questions in Spanish about shipping records from *Diario de la Marina*. Four agents turn a question into a query, run it against the archive with PandasAI, format the result and check it before FastAPI returns the answer.
-
-<p align="center"><a href="https://github.com/danro-dev/Sistema-Multiagente-HChat">
+<p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/hchat-en-mobile.svg">
-    <img src="./assets/hchat-en.svg" width="100%" alt="HChat · Which ships arrived in Havana? LangGraph routes the question through interpretation, analysis, formatting and validation.">
+    <source media="(max-width: 600px)" srcset="./assets/activity-en-mobile.svg">
+    <img src="./assets/activity-en.svg" width="100%" alt="GitHub · 5927 contributions since 2022 · 163 repositories · 5 organizations · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51)">
   </picture>
-</a></p>
+</p>
 
-<img src="./assets/qry-icon.svg" width="18" alt=""> &nbsp;**[qry-doc](https://github.com/danro-dev/qry-doc)** &nbsp; Ask a question about a CSV file or SQL database and get a chart, a filtered dataset or a PDF report. Built with Python and PandasAI.
-
-<img src="./assets/jarv1s-icon.svg" width="18" alt=""> &nbsp;**[Jarv1s](https://github.com/danro-dev/Jarv1s)** &nbsp; A local voice assistant prototype. Whisper transcribes speech, a model in LM Studio answers and Piper reads the reply aloud.
-
-<img src="./assets/audire-icon.svg" width="18" alt=""> &nbsp;**[Audire](https://github.com/danro-dev/Audire)** &nbsp; An offline Android reader and audiobook player built with Kotlin and Jetpack Compose. Reading progress and notes travel with your files.
+The calendar includes public and private contributions. Each language is counted once per repository where I’ve contributed commits or pull requests. Forks are excluded.
 
 ## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Technology stack
 

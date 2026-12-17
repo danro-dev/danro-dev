@@ -9,9 +9,9 @@
   <a href="./README.md">English</a>
 </p>
 
-Soy **Daniel Rojas Grass**. Construyo **sistemas multiagente**, desde los servicios en Python que buscan información y ejecutan herramientas hasta las interfaces en React donde las personas revisan los resultados.
+Soy **Daniel Rojas Grass**, investigador de IA e ingeniero full-stack. Desarrollo **agentes de voz para sistemas CRM** que participan en llamadas telefónicas. Trabajo tanto en el procesamiento de audio en tiempo real como en el diseño de lo que ve el equipo al terminar la llamada.
 
-He liderado el desarrollo frontend y diseñado sistemas de generación aumentada por recuperación (RAG) y asistentes de voz locales. Con **Claude Code**, **Codex** y **Google Antigravity** reparto tareas entre agentes, pruebo los cambios y reviso el código antes de publicarlo.
+Diseño **sistemas multiagente** que recuperan contexto con RAG y usan herramientas mediante MCP. He liderado el desarrollo frontend y utilizo **Claude Code**, **Codex** y **Google Antigravity** para distribuir tareas entre agentes, probar cambios y revisar su código.
 
 <p align="center">
   <a href="https://claude.com/product/claude-code"><img src="./assets/claude.svg" alt="Claude Code" height="44"></a>
@@ -19,22 +19,16 @@ He liderado el desarrollo frontend y diseñado sistemas de generación aumentada
   <a href="https://antigravity.google/"><img src="./assets/antigravity.svg" alt="Google Antigravity" height="44"></a>
 </p>
 
-## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Proyectos destacados
+## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Actividad en GitHub
 
-<img src="./assets/hchat-icon.svg" width="18" alt=""> &nbsp;**[HChat](https://github.com/danro-dev/Sistema-Multiagente-HChat)** &nbsp; Para mi tesis desarrollé un sistema que permite consultar en español los registros marítimos del *Diario de la Marina*. Cuatro agentes interpretan la pregunta, consultan el archivo con PandasAI, dan formato al resultado y lo validan antes de que FastAPI devuelva la respuesta.
-
-<p align="center"><a href="https://github.com/danro-dev/Sistema-Multiagente-HChat">
+<p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/hchat-es-mobile.svg">
-    <img src="./assets/hchat-es.svg" width="100%" alt="HChat · ¿Qué barcos llegaron a La Habana? LangGraph coordina la interpretación, el análisis, el formato y la validación.">
+    <source media="(max-width: 600px)" srcset="./assets/activity-es-mobile.svg">
+    <img src="./assets/activity-es.svg" width="100%" alt="GitHub · 5927 contribuciones desde 2022 · 163 repositorios · 5 organizaciones · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51)">
   </picture>
-</a></p>
+</p>
 
-<img src="./assets/qry-icon.svg" width="18" alt=""> &nbsp;**[qry-doc](https://github.com/danro-dev/qry-doc)** &nbsp; Convierte preguntas sobre archivos CSV o bases SQL en gráficos, datos filtrados o informes PDF con Python y PandasAI.
-
-<img src="./assets/jarv1s-icon.svg" width="18" alt=""> &nbsp;**[Jarv1s](https://github.com/danro-dev/Jarv1s)** &nbsp; Prototipo de asistente de voz local. Whisper transcribe la pregunta, un modelo en LM Studio responde y Piper lee la respuesta.
-
-<img src="./assets/audire-icon.svg" width="18" alt=""> &nbsp;**[Audire](https://github.com/danro-dev/Audire)** &nbsp; Lector de libros y reproductor de audiolibros para Android que funciona sin conexión. Guarda el progreso y las notas junto a los archivos. Desarrollado en Kotlin y Jetpack Compose.
+El calendario incluye contribuciones públicas y privadas. Cada lenguaje se cuenta una vez por repositorio donde he aportado commits o pull requests. Se excluyen los forks.
 
 ## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Tecnologías
 

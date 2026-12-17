@@ -24,7 +24,7 @@ Diseño **sistemas multiagente** que recuperan contexto con RAG y usan herramien
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/activity-es-mobile.svg">
-    <img src="./assets/activity-es.svg" width="100%" alt="GitHub · 5927 contribuciones desde 2022 · 163 repositorios · 5 organizaciones · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51), Shell (35), Makefile (19), PowerShell (9), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), Go (2), HCL (2), MDX (2), SCSS (2), Astro (1), BibTeX Style (1), C (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), Procfile (1), Ren'Py (1), Rust (1)">
+    <img src="./assets/activity-es.svg" width="100%" alt="GitHub · 5929 contribuciones desde 2022 · 163 repositorios · 5 organizaciones · HTML (111), JavaScript (109), CSS (102), TypeScript (98), Python (59), Dockerfile (51), Shell (35), Makefile (19), PowerShell (9), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), Go (2), HCL (2), MDX (2), SCSS (2), Astro (1), BibTeX Style (1), C (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), Procfile (1), Ren'Py (1), Rust (1)">
   </picture>
 </p>
 

@@ -36,13 +36,18 @@ jobs:
         run: |
           set -euo pipefail
           python3 - <<'PY'
+          from base64 import b64encode
           from pathlib import Path
           from xml.etree import ElementTree as ET
+          artwork = 'data:image/webp;base64,' + b64encode(Path('assets/harbor.webp').read_bytes()).decode('ascii')
           for lang in ('en', 'es'):
               for size in ('', '-mobile'):
                   root = ET.parse(Path(f'assets/activity-{lang}{size}.svg')).getroot()
                   assert root.tag.endswith('}svg')
-                  assert not any(el.tag.endswith(('}script','}foreignObject','}image')) for el in root.iter())
+                  assert not any(el.tag.endswith(('}script','}foreignObject')) for el in root.iter())
+                  images = [el for el in root.iter() if el.tag.endswith('}image')]
+                  assert len(images) == 1 and images[0].get('href') == artwork
+                  assert all(el is images[0] and k == 'href' for el in root.iter() for k in el.attrib if k.endswith('href'))
           PY
           git add -- README.md README.es.md assets/activity-{en,es}{,-mobile}.svg
           git diff --cached --check

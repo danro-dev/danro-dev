@@ -24,7 +24,7 @@ I design **multi-agent systems** that retrieve context with RAG and use tools th
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/activity-en-mobile.svg">
-    <img src="./assets/activity-en.svg" width="100%" alt="GitHub · 5929 contributions since 2022 · 164 repositories · 5 organizations · HTML (111), JavaScript (110), CSS (102), TypeScript (98), Python (59), Dockerfile (51), Shell (35), Makefile (19), PowerShell (9), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), Go (2), HCL (2), MDX (2), SCSS (2), Astro (1), BibTeX Style (1), C (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), Procfile (1), Ren'Py (1), Rust (1)">
+    <img src="./assets/activity-en.svg" width="100%" alt="GitHub · 5995 contributions since 2022 · 165 repositories · 5 organizations · HTML (112), JavaScript (111), CSS (103), TypeScript (98), Python (60), Dockerfile (52), Shell (36), Makefile (19), PowerShell (10), PLpgSQL (8), Mako (7), TeX (5), Batchfile (3), Jupyter Notebook (3), C (2), Go (2), HCL (2), MDX (2), Rust (2), SCSS (2), Astro (1), BibTeX Style (1), C# (1), C++ (1), Go Template (1), Java (1), Kotlin (1), NSIS (1), Procfile (1), Ren'Py (1)">
   </picture>
 </p>
 

@@ -1,38 +1,25 @@
-<div align="center">
-
-<a href="https://github.com/danro-dev/danro-dev/blob/main/assets/danro.webp">
-  <img src="./assets/danro.webp" alt="Daniel Rojas Grass · DanRo · AI &amp; Full-Stack Engineer" width="100%" />
-</a>
-
-<a href="https://danro-dev.github.io"><img src="https://img.shields.io/badge/Portafolio-danro--dev.github.io-2dd4bf?style=flat-square&labelColor=0b1016" alt="Portafolio"/></a>
-<a href="https://www.linkedin.com/in/danrodev"><img src="https://img.shields.io/badge/LinkedIn-danrodev-38bdf8?style=flat-square&labelColor=0b1016" alt="LinkedIn"/></a>
-<a href="https://x.com/danrodev"><img src="https://img.shields.io/badge/X-@danrodev-818cf8?style=flat-square&labelColor=0b1016" alt="X"/></a>
-<a href="mailto:danrodeveloper@outlook.com"><img src="https://img.shields.io/badge/Correo-danrodeveloper@outlook.com-a78bfa?style=flat-square&labelColor=0b1016" alt="Correo"/></a>
-<a href="./README.md"><img src="https://img.shields.io/badge/Read_in-English-c084fc?style=flat-square&labelColor=0b1016" alt="English"/></a>
-
-</div>
-
-Soy **Daniel Rojas Grass** (DanRo), investigador de IA e ingeniero full-stack. Diseño sistemas donde los modelos de lenguaje resuelven tareas concretas y desarrollo el producto que los lleva hasta el usuario.
-
-| Área | Qué desarrollo |
-|:--|:--|
-| **Agentes de voz** | Agentes que atienden llamadas telefónicas desde un CRM |
-| **Sistemas multiagente** | Agentes coordinados que recuperan información con RAG y utilizan herramientas mediante MCP |
-| **Frontend** | He liderado el desarrollo de interfaces desde el diseño hasta el lanzamiento |
-| **Desarrollo con IA** | Reparto las tareas entre Claude Code, Codex y Antigravity. Reviso cada línea de código. |
-
 <p align="center">
-  <a href="https://claude.com/product/claude-code"><img src="./assets/claude.svg" alt="Claude Code" height="34"/></a>&nbsp;
-  <a href="https://openai.com/codex"><img src="./assets/codex.svg" alt="Codex" height="34"/></a>&nbsp;
-  <a href="https://antigravity.google"><img src="./assets/antigravity.svg" alt="Google Antigravity" height="34"/></a>
+  <img src="./assets/danro.webp" width="100%" alt="Daniel Rojas Grass · DanRo · AI &amp; Full-Stack Engineer">
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/stack-es-mobile.svg">
-    <img src="./assets/stack-es.svg" width="100%" alt="Tecnologías · LangGraph, MCP, RAG, n8n, OpenAI, Gemini, Python, TypeScript, Rust, Kotlin, React, Next.js, FastAPI, Django, Express, PostgreSQL, Docker, AWS, Git"/>
-  </picture>
+  <a href="https://danro-dev.github.io/"><strong>Portafolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/danrodev/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:danrodeveloper@outlook.com"><strong>Correo</strong></a> &nbsp; · &nbsp;
+  <a href="./README.md">English</a>
 </p>
+
+Soy **Daniel Rojas Grass**, investigador de IA e ingeniero full-stack. Desarrollo **agentes de voz para sistemas CRM** que participan en llamadas telefónicas. Trabajo tanto en el procesamiento de audio en tiempo real como en el diseño de lo que ve el equipo al terminar la llamada.
+
+Diseño **sistemas multiagente** que recuperan contexto con RAG y usan herramientas mediante MCP. He liderado el desarrollo frontend y utilizo **Claude Code**, **Codex** y **Google Antigravity** para distribuir tareas entre agentes, probar cambios y revisar su código.
+
+<p align="center">
+  <a href="https://claude.com/product/claude-code"><img src="./assets/claude.svg" alt="Claude Code" height="44"></a>
+  <a href="https://openai.com/codex/"><img src="./assets/codex.svg" alt="Codex" height="44"></a>
+  <a href="https://antigravity.google/"><img src="./assets/antigravity.svg" alt="Google Antigravity" height="44"></a>
+</p>
+
+## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Actividad en GitHub
 
 <p align="center">
   <picture>
@@ -43,11 +30,24 @@ Soy **Daniel Rojas Grass** (DanRo), investigador de IA e ingeniero full-stack. D
 
 El calendario incluye contribuciones públicas y privadas. Cada lenguaje cuenta una vez por repositorio donde he aportado commits o pull requests, incluidos proyectos de equipo. Las cifras reflejan los lenguajes presentes en esos proyectos.
 
+## <img src="./assets/mark.svg" width="28" alt=""> &nbsp;Tecnologías
+
+<img src="./assets/stack.svg" width="100%" alt="Python, TypeScript, React, Next.js, FastAPI, LangGraph, OpenAI, Gemini, MCP, n8n, PostgreSQL, Docker, AWS, Git">
+
+| Área | Lenguajes, frameworks y herramientas |
+| :--- | :--- |
+| **Agentes y búsqueda** | LangGraph · LangChain · LangSmith · Google ADK · MCP · A2A · RAG · n8n |
+| **Modelos y voz** | OpenAI API · Gemini API · Hugging Face · LM Studio · Whisper · Piper · Vapi |
+| **Lenguajes** | Python · TypeScript · JavaScript · Kotlin · Java · C++ · SQL |
+| **Interfaces** | React · Next.js · Redux · Astro · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Ant Design · Gradio · Jetpack Compose |
+| **Backend** | FastAPI · Django · Django REST Framework · Node.js · Express · Spring Boot · WebSockets |
+| **Datos y análisis** | PostgreSQL · MongoDB · ChromaDB · Pinecone · pandas · PandasAI · Jupyter · Google Colab |
+| **Nube y herramientas** | AWS Lambda · API Gateway · Docker · Git · GitHub · VS Code · Cursor · GitHub Copilot · NetBeans |
+
+<img src="./assets/orbit.svg" width="100%" alt="">
+
 <p align="center">
-  <a href="mailto:danrodeveloper@outlook.com">
-    <picture>
-      <source media="(max-width: 600px)" srcset="./assets/connect-es-mobile.svg">
-      <img src="./assets/connect-es.svg" width="100%" alt="Creemos algo juntos · danrodeveloper@outlook.com"/>
-    </picture>
-  </a>
+  <strong>¿Tienes un proyecto en mente?</strong> &nbsp; <a href="mailto:danrodeveloper@outlook.com">danrodeveloper@outlook.com</a>
+  <br>
+  <a href="https://github.com/danro-dev">GitHub</a> &nbsp; · &nbsp; <a href="https://x.com/danrodev">X / @danrodev</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/danrodev/">LinkedIn</a>
 </p>

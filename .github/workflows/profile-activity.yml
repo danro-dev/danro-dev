@@ -16,6 +16,7 @@ jobs:
   refresh:
     if: github.repository == 'danro-dev/danro-dev' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    environment: profile-statistics
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
@@ -29,6 +30,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE_COUNTS: ${{ secrets.PROFILE_COUNTS }}
+          PROFILE_BASE: ${{ secrets.PROFILE_BASE }}
+          PROFILE_APP_KEY: ${{ secrets.PROFILE_APP_KEY }}
+          PROFILE_APP_ID: ${{ secrets.PROFILE_APP_ID }}
         run: node scripts/activity.mjs
       - name: Check and publish the profile
         env:

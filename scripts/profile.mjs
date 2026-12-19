@@ -170,7 +170,7 @@ function calendar({today,history,repos,external,orgs}){
   return s+'</g>'
 }
 
-function languages({languages,repos,repositoryDate,today}){
+function languages({languages,repos,repositoryDate,today,cachedDate}){
   let s=txt(28,0,[languages.length+' languages',languages.length+' lenguajes'],32,cream,'pixel')
   s+=txt(740,0,['Repositories per language','Repositorios por lenguaje'],16,dim,'body','end')
   const cols=3,rows=Math.ceil(languages.length/cols)
@@ -184,7 +184,9 @@ function languages({languages,repos,repositoryDate,today}){
   const base=rows*42+31
   const stamp=fmtDate(repositoryDate||today)
   s+=txt(28,base,['Each language counts once per repository with my commits or pull requests,','Cada lenguaje cuenta una vez por repositorio con commits o pull requests míos,'],16,dim)
-  s+=txt(28,base+22,['including team projects. Repository data updated '+stamp[0]+'.','incluidos los proyectos de equipo. Datos de repositorios del '+stamp[1]+'.'],16,dim)
+  s+=txt(28,base+22,cachedDate
+    ? ['including team projects. Some data is from '+fmtDate(cachedDate)[0]+'.','incluidos los proyectos de equipo. Algunos datos son del '+fmtDate(cachedDate)[1]+'.']
+    : ['including team projects. Repository data updated '+stamp[0]+'.','incluidos los proyectos de equipo. Datos de repositorios del '+stamp[1]+'.'],16,dim)
   return {art:s,height:base+22}
 }
 

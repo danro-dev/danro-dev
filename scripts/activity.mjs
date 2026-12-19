@@ -28,9 +28,11 @@ const {github,graph}=client(process.env.GH_TOKEN)
 function calendar(graph,viewer){
   const today=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Caracas'})
   const dates=new Map()
+  const anonymized=new Set()
   for(let year=Number(viewer.createdAt.slice(0,4));year<=+today.slice(0,4);year++){
     const last=year==today.slice(0,4)?today:year+'-12-31'
-    const {contributionCalendar:cal}=graph(`query {viewer:user(login:"danro-dev"){ contributionsCollection(from:"${year}-01-01T00:00:00Z",to:"${last}T23:59:59Z"){contributionCalendar{totalContributions weeks {contributionDays{date contributionCount}}}}}}`).viewer.contributionsCollection
+    const {contributionCalendar:cal,restrictedContributionsCount}=graph(`query {viewer:user(login:"danro-dev"){ contributionsCollection(from:"${year}-01-01T00:00:00Z",to:"${last}T23:59:59Z"){restrictedContributionsCount contributionCalendar{totalContributions weeks {contributionDays{date contributionCount}}}}}}`).viewer.contributionsCollection
+    if(restrictedContributionsCount>0)anonymized.add(String(year))
     const days=cal.weeks.flatMap(w=>w.contributionDays)
     assert.equal(days.reduce((a,d)=>a+d.contributionCount,0),cal.totalContributions)
     for (const {date,contributionCount} of days){
@@ -40,7 +42,7 @@ function calendar(graph,viewer){
   }
   const history=Object.fromEntries([...dates].filter(([date])=>date>=viewer.createdAt.slice(0,10)))
   assert(Object.hasOwn(history,today))
-  return {today,history}
+  return {today,history,anonymized}
 }
 
 function repositories(graph,viewer,ids,includePublic,records){
@@ -119,29 +121,6 @@ function local(){
   return data
 }
 
-function fromSnapshot(){
-  const {today,start,counts,repos,external,orgs,languages}=JSON.parse(process.env.PROFILE_COUNTS)
-  const history={}
-  for(const [i,n] of counts.entries()){
-    assert(Number.isSafeInteger(n)&&n>=0)
-    history[new Date(Date.parse(start)+86400000*i).toISOString().slice(0,10)]=n
-  }
-  assert.equal(Object.keys(history).at(-1),today)
-  const now=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Caracas'})
-  if(Date.now()-Date.parse(today)>48*3600000)console.log('::warning::Repository statistics are more than a day old. Check the local collector.')
-  // The profile workflow token can also refresh the public contribution calendar
-  // (including anonymized contributions shared by the user) between snapshots.
-  if(process.env.GITHUB_ACTIONS==='true' && now>=today){
-    const from=today+'T00:00:00Z',to=now+'T23:59:59Z'
-    const query='query($from:DateTime!,$to:DateTime!){user(login:"danro-dev"){contributionsCollection(from:$from,to:$to){contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}'
-    const calendar=graph(query,{from,to}).user.contributionsCollection.contributionCalendar
-    for(const {date,contributionCount} of calendar.weeks.flatMap(w=>w.contributionDays)){
-      if(date>=today&&date<=now)history[date]=Math.max(history[date]??0,contributionCount)
-    }
-  }
-  return {today:Object.keys(history).at(-1),history,repos,external,orgs,languages,repositoryDate:today}
-}
-
 async function cloud(){
   const base=JSON.parse(process.env.PROFILE_BASE)
   const {viewer}=graph('query {viewer:user(login:"danro-dev"){id createdAt}}')
@@ -157,34 +136,38 @@ async function cloud(){
   const data=calendar(graph,viewer)
   const visible={...data.history}
   let installed=0
-  const tokens=process.env.PROFILE_APP_KEY ? installations(new Set(base.owners)) : []
+  const tokens=installations(new Set(base.owners))
   for await(const token of tokens){
     const app=client(token)
     const pages=app.github(['installation/repositories?per_page=100','--paginate','--slurp'])
     const list=pages.flatMap(p=>p.repositories)
     assert.equal(list.length,pages[0].total_count)
     repositories(app.graph,viewer,new Set(list.map(r=>r.node_id)),false,records)
-    // All installations see the same public calendar. Add only their extra
-    // visible contributions, never the shared or anonymized counts twice.
-    const scope=calendar(app.graph,viewer)
-    assert.equal(scope.today,data.today)
-    for(const [date,n] of Object.entries(scope.history)){
-      data.history[date]+=Math.max(0,n-visible[date])
+    // When GitHub publishes anonymized activity, its calendar already includes
+    // all installations. Only add per-installation deltas for hidden activity.
+    if(!data.anonymized.has(data.today.slice(0,4))){
+      const scope=calendar(app.graph,viewer)
+      assert.equal(scope.today,data.today)
+      for(const [date,n] of Object.entries(scope.history)){
+        if(date>=base.date&&!data.anonymized.has(date.slice(0,4))){
+          data.history[date]+=Math.max(0,n-visible[date])
+        }
+      }
     }
     installed++
   }
-  if(!installed){
-    console.log('::warning::App installation pending. Using the previous snapshot during setup.')
-    return fromSnapshot()
-  }
+  assert(installed>0,'No authorized App installations')
   let cached=0
   for(const [id,record] of base.records){
     if(!records.has(id)){records.set(id,record);cached++}
   }
   for(const [i,n] of base.counts.entries()){
     const date=new Date(Date.parse(base.start)+i*86400000).toISOString().slice(0,10)
-    data.history[date]=Math.max(data.history[date]??0,n)
+    // Use the account owner's verified history before the cutover. The
+    // migration day was partial, so allow new contributions on that day.
+    data.history[date]=date<base.date?n:Math.max(data.history[date]??0,n)
   }
+  console.log('Calendar includes anonymized contributions:',data.anonymized.has(data.today.slice(0,4)))
   console.log('Authorized installations:',installed,'Repositories retained from migration:',cached)
   if(cached)console.log('::warning::Some repositories are still using migration data. Check installation approvals and repository selection.')
   const result=summarize(data,records)
